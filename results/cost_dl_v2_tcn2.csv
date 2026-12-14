@@ -1,0 +1,2 @@
+model,fit_s,pred_s,n_params,n_train,best_val
+tcn2,3458.0,71.3,427508,3290786,0.22661010539897566

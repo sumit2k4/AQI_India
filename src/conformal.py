@@ -1,6 +1,7 @@
 """Conformal calibration of the RGDF regime-gated quantile heads.
 
-Methods compared (target 90% coverage), calibrated on 2024, tested on 2025:
+Methods compared (target 90% coverage), calibrated on the even 7-day blocks of 2024
+(the odd blocks serve configuration selection), tested on 2025:
   raw   uncalibrated gated quantile interval [q05, q95]
   scp   split conformal: symmetric band around the RGDF point forecast
   cqr   conformalized quantile regression, marginal correction
@@ -29,6 +30,14 @@ except Exception:
     POINT = "rgdf_nodecomp"
 
 
+def week_parity(ts):
+    """0 / 1 for alternating 7-day blocks of the calibration year, counted from 1 January.
+    Even blocks are used for the conformal corrections and odd blocks for configuration
+    selection, so that no observation serves both purposes."""
+    t0 = pd.Timestamp(year=ts.min().year, month=1, day=1)
+    return (((ts - t0).dt.days) // 7) % 2
+
+
 def qhat(scores, alpha):
     n = len(scores)
     if n == 0:
@@ -43,6 +52,7 @@ def main():
         df = pd.read_parquet(os.path.join(RES, "preds_h%d.parquet" % h))
         df["regime"] = pd.cut(df["persistence"], BINS, labels=BIN_NAMES)
         cal = df[df.split == "cal"].dropna(subset=["y", QLO, QHI, POINT])
+        cal = cal[week_parity(cal.ts) == 0]      # even 7-day blocks only (odd blocks: selection)
         te = df[df.split == "test"].dropna(subset=["y", QLO, QHI, POINT]).copy()
 
         te["lo_raw"], te["hi_raw"] = te[QLO], te[QHI]

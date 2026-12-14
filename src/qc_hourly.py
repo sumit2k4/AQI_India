@@ -37,7 +37,7 @@ def qc_series(s):
     s = s.astype(float)
     s[(s <= 0) | (s > 1500)] = np.nan
     # Q2: flag runs of >=8 identical consecutive non-nan values
-    v = s.values
+    v = s.to_numpy(dtype=float, copy=True)
     grp = np.cumsum(np.concatenate([[True], v[1:] != v[:-1]]))
     grp_series = pd.Series(v).groupby(grp)
     runlen = grp_series.transform("size").values
@@ -68,14 +68,14 @@ def main():
         g = g.set_index("Timestamp")
         pm, nstuck = qc_series(g[PM])
         stuck_total += nstuck
-        hourly = pm.resample("1H").agg(["mean", "count"])
+        hourly = pm.resample("1h").agg(["mean", "count"])
         pm25 = hourly["mean"].where(hourly["count"] >= 2)
         rec = pd.DataFrame({"pm25": pm25})
         for src, dst in COVARS.items():
             if src in g.columns:
                 cv = g[src].astype(float)
                 cv[cv < -50] = np.nan
-                rec[dst] = cv.resample("1H").mean()
+                rec[dst] = cv.resample("1h").mean()
         rec["sid"] = sid
         rec["city"] = g["City"].iloc[0]
         rec["state"] = g["State"].iloc[0]

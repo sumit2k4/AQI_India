@@ -107,7 +107,7 @@ def run_model(name, net, X, Xf, idx, tr_pairs, ca_pairs, te_pairs, mu, sd,
     ckpt = os.path.join(RES, name + "_ckpt.pt")
     start, done = 0, False
     if os.path.exists(ckpt):
-        c = torch.load(ckpt, map_location=DEV)
+        c = torch.load(ckpt, map_location=DEV, weights_only=False)
         net.load_state_dict(c["net"]); opt.load_state_dict(c["opt"])
         sched.load_state_dict(c["sched"])
         if "scaler" in c:

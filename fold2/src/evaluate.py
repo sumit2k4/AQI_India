@@ -42,6 +42,12 @@ def metrics(y, p):
         n=int(m.sum()))
 
 
+def week_parity(ts):
+    """0 / 1 for alternating 7-day blocks of the calibration year, counted from 1 January."""
+    t0 = pd.Timestamp(year=ts.min().year, month=1, day=1)
+    return (((ts - t0).dt.days) // 7) % 2
+
+
 def select_proposed():
     """Choose the deployed framework configuration on the CALIBRATION year
     only (2024): combined normalized score of overall and severe MAE summed
@@ -52,6 +58,7 @@ def select_proposed():
     for h in HORIZONS:
         df = pd.read_parquet(os.path.join(RES, "preds_h%d.parquet" % h))
         ca = df[df.split == "cal"]
+        ca = ca[week_parity(ca.ts) == 1]        # odd 7-day blocks only (even blocks: calibration)
         present = [c for c in cands if c in ca.columns]
         m_all, m_sev = {}, {}
         for c in present:

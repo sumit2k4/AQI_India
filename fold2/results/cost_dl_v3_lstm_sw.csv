@@ -1,0 +1,2 @@
+model,fit_s,pred_s,n_params,n_train,best_val
+lstm_sw,8845.1,587.3,466196,2603660,0.32892274841323227

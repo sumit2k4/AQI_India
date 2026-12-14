@@ -1,0 +1,11 @@
+h1 already has rgdf_hard, skipping
+h6 already has rgdf_hard, skipping
+h12 already has rgdf_hard, skipping
+h24 already has rgdf_hard, skipping
+band           transition-1  transition-2
+model                                    
+rgdf_hard             18.17         72.20
+rgdf_nodecomp         18.03         71.70
+stpf                  17.84         64.49
+stpf_w                18.11         71.95
+TRANSITION DONE

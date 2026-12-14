@@ -1,9 +1,13 @@
-proposed configuration (selected on 2024): rgdf {'rgdf': 0.0, 'rgdf_nogate': 0.0, 'rgdf_nodecomp': 8.036023630800358, 'stpf_w': 8.023332402061328}
+proposed configuration (selected on 2024): rgdf {'rgdf': 0.0, 'rgdf_nogate': 0.0, 'rgdf_nodecomp': 8.038591671272382, 'stpf_w': 8.026038725947542}
 h                  1      6      12     24
 model                                     
 climatology     33.10  33.26  33.31  33.40
 lgbm_uni         8.12  20.57  22.88  24.04
 lstm             8.39  20.11  22.69  24.03
+lstm2            8.44  20.22  22.73  24.19
+lstm_sw          8.66  21.24  24.14  25.71
+lstm_swf         8.54  20.84  24.04  25.25
+ols              8.77  24.61  26.13  25.46
 persistence      9.85  29.44  34.44  27.31
 rgdf_nodecomp    7.78  20.03  22.91  24.54
 ridge            8.77  24.61  26.13  25.46
@@ -17,6 +21,10 @@ model
 climatology     0.514  0.514  0.513  0.512
 lgbm_uni        0.948  0.745  0.694  0.657
 lstm            0.948  0.748  0.687  0.658
+lstm2           0.947  0.746  0.689  0.669
+lstm_sw         0.945  0.736  0.679  0.632
+lstm_swf        0.947  0.737  0.669  0.643
+ols             0.942  0.705  0.666  0.664
 persistence     0.926  0.520  0.380  0.558
 rgdf_nodecomp   0.951  0.767  0.708  0.668
 ridge           0.942  0.705  0.666  0.664

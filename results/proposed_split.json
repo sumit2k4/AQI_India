@@ -1,0 +1,17 @@
+{
+ "col": "rgdf_nodecomp",
+ "selection_rows": "odd_blocks",
+ "scores_odd_blocks": {
+  "rgdf": 8.245231120848665,
+  "rgdf_nogate": 8.256004174638989,
+  "rgdf_nodecomp": 8.026187030509645,
+  "stpf_w": 8.075787307532924
+ },
+ "scores_full_year": {
+  "rgdf": 8.276688954964825,
+  "rgdf_nogate": 8.245587133175011,
+  "rgdf_nodecomp": 8.06593041792381,
+  "stpf_w": 8.087957781973719
+ },
+ "full_year_choice": "rgdf_nodecomp"
+}

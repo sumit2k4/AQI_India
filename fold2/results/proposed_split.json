@@ -1,0 +1,13 @@
+{
+ "col": "stpf_w",
+ "selection_rows": "odd_blocks",
+ "scores_odd_blocks": {
+  "rgdf_nodecomp": 8.03859167127238,
+  "stpf_w": 8.026038725947542
+ },
+ "scores_full_year": {
+  "rgdf_nodecomp": 8.036023630800358,
+  "stpf_w": 8.023332402061328
+ },
+ "full_year_choice": "stpf_w"
+}

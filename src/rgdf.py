@@ -11,7 +11,8 @@ Mechanism (all causal; fixed a priori, no tuning on cal/test):
                   regime-conditional CQR downstream
 
 Appends to results/preds_h{h}.parquet: rgdf, rgdf_nogate, rgdf_nodecomp,
-rgdf_q05, rgdf_q95. Writes results/cost_rgdf.csv with fit/predict timings.
+rgdf_q05, rgdf_q95. Writes results/cost_rgdf.csv with fit/predict timings and
+saves every fitted booster under results/models/.
 """
 import gc
 import os
@@ -42,11 +43,19 @@ def memberships(x):
     return w_low / tot, w_mid / tot, w_high / tot
 
 
+def save_booster(m, tag):
+    """Keep the fitted booster (results/models/<tag>.txt) for attribution analyses."""
+    d = os.path.join(RES, "models")
+    os.makedirs(d, exist_ok=True)
+    m.booster_.save_model(os.path.join(d, tag + ".txt"))
+
+
 def fit_predict(Xtr, ytr, wtr, frames, feat, tag, cost, cat=("sid_code",)):
     t0 = time.time()
     m = lgb.LGBMRegressor(**T.LGB_PARAMS)
     m.fit(Xtr, ytr, sample_weight=wtr, categorical_feature=list(cat))
     fit_s = time.time() - t0
+    save_booster(m, tag)
     outs = []
     pred_s = 0.0
     for d in frames:
@@ -65,6 +74,7 @@ def fit_predict_q(Xtr, ytr, wtr, frames, feat, q, tag, cost):
     p["alpha"] = q
     m = lgb.LGBMRegressor(**p)
     m.fit(Xtr, ytr, sample_weight=wtr, categorical_feature=["sid_code"])
+    save_booster(m, tag)
     outs = [m.predict(d[feat]).astype("float32") for d in frames]
     cost.append(dict(model=tag, fit_s=round(time.time() - t0, 1),
                      pred_s=0.0, n_train=len(Xtr)))

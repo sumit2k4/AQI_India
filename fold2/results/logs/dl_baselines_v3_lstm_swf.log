@@ -1,0 +1,11 @@
+device: cuda
+pairs train/cal/test: 2603660 683215 704919
+feature array: (90, 52609, 45) features: 45
+lstm_swf resumed after epoch 2 (best 0.3298, bad 1)
+lstm_swf epoch 3 train 0.2805 val 0.3398 lr 1.00e-03 (804 s)
+lstm_swf epoch 4 train 0.2664 val 0.3398 lr 5.00e-04 (1073 s)
+lstm_swf epoch 5 train 0.2480 val 0.3421 lr 5.00e-04 (1337 s)
+lstm_swf epoch 6 train 0.2410 val 0.3424 lr 5.00e-04 (1612 s)
+early stop
+lstm_swf saved
+DL V3 TRAIN DONE ['lstm_swf']

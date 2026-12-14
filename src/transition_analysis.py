@@ -135,7 +135,7 @@ def analyse():
         # continuity: consecutive-hour forecast change
         te = te.sort_values(["sid", "ts"])
         same = (te.sid == te.sid.shift(1)) & \
-               ((te.ts - te.ts.shift(1)) == pd.Timedelta("1H"))
+               ((te.ts - te.ts.shift(1)) == pd.Timedelta("1h"))
         x0, x1 = te.persistence.shift(1), te.persistence
         cross = same & (((x0 - BOUNDS[0]) * (x1 - BOUNDS[0]) < 0)
                         | ((x0 - BOUNDS[1]) * (x1 - BOUNDS[1]) < 0))

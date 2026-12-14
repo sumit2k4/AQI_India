@@ -6,7 +6,7 @@ whether the findings depend on the 2025 test year (paper Section 3.14, Tables 15
 | Split | Period | Use |
 |---|---|---|
 | train | 2019-01-08 to 2022-12-31 | fitting all models |
-| calibration | 2023 | conformal calibration, early stopping |
+| calibration | 2023 | odd 7-day blocks: configuration selection check; even 7-day blocks: conformal calibration; early stopping |
 | test | 2024 | single evaluation pass; nothing tuned on 2024 |
 
 Everything else is identical to the main pipeline: the same 90 stations
@@ -32,6 +32,7 @@ re-tuned TCN and the Transformer. The LSTM and TCN use the configurations of
 | `rgdf_fold2.py` | RGF experts and gated q05 / q95 heads only (no decomposition variants) |
 | `patch_seasonal_h6.py`, `rgdf.py`, `evaluate.py` | unchanged |
 | `conformal.py`, `significance.py` | point column fixed to `rgdf_nodecomp` |
+| `ols_baseline.py`, `dl_baselines_v3.py`, `conformal_variants.py`, `balanced_metrics.py`, `significance_sens.py`, `spatial_holdout.py` | revision-2 analyses (see the main README, stages R9-R15); split dates passed on the command line |
 | `dl_baselines_v2.py --models lstm2`, `dl_baselines_v2.py --merge`, `metrics_subset.py` | split dates only; the re-tuned LSTM, its merge into the prediction files and its metrics (`metrics_subset.csv`, `exceedance_subset.csv`) |
 
 Run with Python 3.14, pandas 3.0, LightGBM 4.7, PyTorch 2.13 (CUDA 12.6), DuckDB 2.0 on an
@@ -54,12 +55,15 @@ at 250 ug/m3 (`point_metrics.csv`, `episode_metrics.csv`, `exceedance_metrics.cs
 | Model | MAE 1 h | MAE 6 h | MAE 12 h | MAE 24 h | Severe MAE 6 h | Severe MAE 24 h | POD 24 h | FAR 24 h | CSI 24 h |
 |---|---|---|---|---|---|---|---|---|---|
 | Persistence | 9.85 | 29.44 | 34.44 | 27.31 | 128.0 | 129.6 | 0.531 | 0.469 | 0.361 |
+| OLS | 8.77 | 24.61 | 26.13 | 25.46 | 112.2 | 125.0 | 0.442 | 0.386 | 0.346 |
 | Ridge | 8.77 | 24.61 | 26.13 | 25.46 | 112.2 | 125.0 | 0.442 | 0.386 | 0.346 |
 | GBM univariate | 8.12 | 20.57 | 22.88 | 24.04 | 110.2 | 134.1 | 0.380 | 0.346 | 0.316 |
 | Unweighted fusion GBM | 7.81 | 19.60 | 22.17 | 23.71 | 105.2 | 133.7 | 0.372 | 0.317 | 0.317 |
 | LSTM | 8.39 | 20.11 | 22.69 | 24.03 | 112.2 | 141.6 | 0.310 | 0.286 | 0.276 |
 | TCN | 8.50 | 19.79 | 22.41 | 23.65 | 105.9 | 132.4 | 0.386 | 0.313 | 0.329 |
 | LSTM (re-tuned) | 8.44 | 20.22 | 22.73 | 24.19 | 111.2 | 122.9 | 0.460 | 0.406 | 0.350 |
+| LSTM-SW (severity-weighted) | 8.66 | 21.24 | 24.14 | 25.71 | 99.4 | 115.3 | 0.572 | 0.477 | 0.376 |
+| LSTM-SWF (severity-weighted, matched features) | 8.54 | 20.84 | 24.04 | 25.25 | 102.5 | 118.7 | 0.559 | 0.451 | 0.383 |
 | Weighting only (ablation) | 7.87 | 20.01 | 22.88 | 24.36 | 94.0 | 115.4 | 0.538 | 0.437 | 0.379 |
 | **RGF (proposed)** | 7.78 | 20.03 | 22.91 | 24.54 | 95.1 | 115.6 | 0.544 | 0.445 | 0.379 |
 

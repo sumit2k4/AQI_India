@@ -25,6 +25,14 @@ QLO, QHI = "rgdf_q05", "rgdf_q95"
 POINT = "rgdf_nodecomp"  # fold 2: fixed to the configuration reported as RGF
 
 
+def week_parity(ts):
+    """0 / 1 for alternating 7-day blocks of the calibration year, counted from 1 January.
+    Even blocks are used for the conformal corrections and odd blocks for configuration
+    selection, so that no observation serves both purposes."""
+    t0 = pd.Timestamp(year=ts.min().year, month=1, day=1)
+    return (((ts - t0).dt.days) // 7) % 2
+
+
 def qhat(scores, alpha):
     n = len(scores)
     if n == 0:
@@ -39,6 +47,7 @@ def main():
         df = pd.read_parquet(os.path.join(RES, "preds_h%d.parquet" % h))
         df["regime"] = pd.cut(df["persistence"], BINS, labels=BIN_NAMES)
         cal = df[df.split == "cal"].dropna(subset=["y", QLO, QHI, POINT])
+        cal = cal[week_parity(cal.ts) == 0]      # even 7-day blocks only (odd blocks: selection)
         te = df[df.split == "test"].dropna(subset=["y", QLO, QHI, POINT]).copy()
 
         te["lo_raw"], te["hi_raw"] = te[QLO], te[QHI]

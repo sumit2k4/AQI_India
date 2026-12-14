@@ -85,14 +85,14 @@ def main():
         g = g.set_index("Timestamp")
         pm, nstuck = Q.qc_series(g[Q.PM])
         stuck_total += nstuck
-        hourly = pm.resample("1H").agg(["mean", "count"])
+        hourly = pm.resample("1h").agg(["mean", "count"])
         pm25 = hourly["mean"].where(hourly["count"] >= 2)
         rec = pd.DataFrame({"pm25": pm25})
         for src, dst in Q.COVARS.items():
             if src in g.columns:
                 cv = g[src].astype(float)
                 cv[cv < -50] = np.nan
-                rec[dst] = cv.resample("1H").mean()
+                rec[dst] = cv.resample("1h").mean()
         rec["sid"] = sid
         rec["city"] = g["City"].iloc[0]
         rec["state"] = g["State"].iloc[0]

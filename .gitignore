@@ -20,3 +20,4 @@ fold2/results/*.parquet
 fold2/results/*.pt
 fold2/results/*.out
 fold2/results/*.log
+results/models/

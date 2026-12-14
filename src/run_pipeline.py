@@ -53,7 +53,11 @@ def main():
         with open(os.path.join(RES, "stage_%s.out" % st.replace(".py", "").replace(" --", "_").replace(" ", "_")), "w",
                   encoding="utf-8") as f:
             f.write((p.stdout or "") + "\n--- STDERR ---\n" + (p.stderr or ""))
-        if p.returncode != 0:
+        # The PyTorch stages can exit with 0xC0000409 (STATUS_STACK_BUFFER_OVERRUN) during interpreter
+        # teardown on Windows after all their work and output files are complete; the completion marker
+        # printed by every script decides success in that case.
+        done_marker = "DONE" in (p.stdout or "")[-400:]
+        if p.returncode != 0 and not (p.returncode == 3221226505 and done_marker):
             log("FAILED %s rc=%d | %s" % (st, p.returncode, (p.stderr or "")[-800:]))
             sys.exit(1)
         log("DONE %s (%.0f s)" % (st, time.time() - t0))

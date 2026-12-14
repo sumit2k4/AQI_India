@@ -46,7 +46,7 @@ LGB_PARAMS = dict(objective="regression_l1", n_estimators=600, learning_rate=0.0
 def build_base(df):
     """Wide hourly panel + static per-station features, all float32."""
     df = df.sort_values(["sid", "ts"])
-    full_idx = pd.date_range(df.ts.min(), df.ts.max(), freq="1H")
+    full_idx = pd.date_range(df.ts.min(), df.ts.max(), freq="1h")
     panels = {}
     for col in ["pm25"] + [c for c in COVARS if c in df.columns]:
         panels[col] = (df.pivot(index="ts", columns="sid", values=col)

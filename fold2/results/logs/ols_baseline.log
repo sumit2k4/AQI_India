@@ -1,0 +1,5 @@
+h=1 ols MAE 8.774 (ridge 8.774) cond 111
+h=6 ols MAE 24.610 (ridge 24.610) cond 108
+h=12 ols MAE 26.125 (ridge 26.125) cond 113
+h=24 ols MAE 25.461 (ridge 25.461) cond 113
+OLS DONE

@@ -1,0 +1,11 @@
+device: cuda
+pairs train/cal/test: 2603660 683215 704919
+lstm_sw epoch 1 train 0.3708 val 0.3289 lr 1.00e-03 (1500 s)
+lstm_sw epoch 2 train 0.3347 val 0.3309 lr 1.00e-03 (2984 s)
+lstm_sw epoch 3 train 0.3117 val 0.3367 lr 1.00e-03 (4445 s)
+lstm_sw epoch 4 train 0.2932 val 0.3359 lr 5.00e-04 (5902 s)
+lstm_sw epoch 5 train 0.2728 val 0.3451 lr 5.00e-04 (7375 s)
+lstm_sw epoch 6 train 0.2642 val 0.3511 lr 5.00e-04 (8845 s)
+early stop
+lstm_sw saved
+DL V3 TRAIN DONE ['lstm_sw']

@@ -36,7 +36,7 @@ def build_arrays():
     df = pd.read_parquet(os.path.join(PROC, "hourly_pm25.parquet"),
                          columns=["ts", "sid", "pm25", "at", "rh", "ws"])
     df = df.sort_values(["sid", "ts"])
-    idx = pd.date_range(df.ts.min(), df.ts.max(), freq="1H")
+    idx = pd.date_range(df.ts.min(), df.ts.max(), freq="1h")
     sids = sorted(df.sid.unique())
     smap = {s: i for i, s in enumerate(sids)}
     nT, nS = len(idx), len(sids)

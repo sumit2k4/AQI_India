@@ -1,0 +1,161 @@
+h=1 tcn block=72 dMAE [-0.60,-0.47] dSev [-5.2,-2.3] dCSI [0.011,0.020]
+h=1 tcn block=168 dMAE [-0.61,-0.46] dSev [-5.8,-2.3] dCSI [0.011,0.021]
+h=1 tcn block=336 dMAE [-0.62,-0.45] dSev [-6.9,-2.3] dCSI [0.012,0.023]
+h=1 lstm block=72 dMAE [-0.69,-0.52] dSev [-6.1,-3.1] dCSI [0.014,0.026]
+h=1 lstm block=168 dMAE [-0.71,-0.51] dSev [-6.8,-3.2] dCSI [0.014,0.027]
+h=1 lstm block=336 dMAE [-0.72,-0.48] dSev [-7.7,-3.2] dCSI [0.014,0.030]
+h=1 stpf block=72 dMAE [-0.09,-0.02] dSev [-3.2,-1.4] dCSI [0.001,0.006]
+h=1 stpf block=168 dMAE [-0.08,-0.02] dSev [-3.8,-1.4] dCSI [0.001,0.006]
+h=1 stpf block=336 dMAE [-0.08,-0.03] dSev [-4.3,-1.3] dCSI [0.001,0.007]
+h=1 stpf_w block=72 dMAE [-0.10,-0.06] dSev [-0.9,-0.4] dCSI [0.001,0.005]
+h=1 stpf_w block=168 dMAE [-0.10,-0.06] dSev [-1.0,-0.4] dCSI [0.001,0.005]
+h=1 stpf_w block=336 dMAE [-0.11,-0.05] dSev [-1.0,-0.5] dCSI [0.001,0.005]
+h=1 lstm2 block=72 dMAE [-0.64,-0.45] dSev [-4.1,-2.0] dCSI [0.015,0.026]
+h=1 lstm2 block=168 dMAE [-0.66,-0.43] dSev [-4.7,-2.0] dCSI [0.014,0.026]
+h=1 lstm2 block=336 dMAE [-0.71,-0.39] dSev [-5.3,-2.1] dCSI [0.014,0.027]
+h=1 tcn2 block=72 dMAE [-0.50,-0.35] dSev [-5.0,-2.2] dCSI [0.008,0.018]
+h=1 tcn2 block=168 dMAE [-0.51,-0.33] dSev [-5.5,-2.2] dCSI [0.008,0.019]
+h=1 tcn2 block=336 dMAE [-0.52,-0.32] dSev [-6.5,-2.3] dCSI [0.009,0.021]
+h=1 transformer block=72 dMAE [-0.80,-0.65] dSev [-7.1,-3.9] dCSI [0.016,0.027]
+h=1 transformer block=168 dMAE [-0.80,-0.65] dSev [-7.4,-3.9] dCSI [0.016,0.028]
+h=1 transformer block=336 dMAE [-0.80,-0.65] dSev [-8.5,-4.0] dCSI [0.017,0.029]
+h=1 lstm_sw block=72 dMAE [-0.95,-0.78] dSev [-3.2,-1.8] dCSI [0.013,0.024]
+h=1 lstm_sw block=168 dMAE [-0.99,-0.76] dSev [-3.1,-1.7] dCSI [0.013,0.024]
+h=1 lstm_sw block=336 dMAE [-1.01,-0.72] dSev [-3.0,-1.4] dCSI [0.012,0.024]
+h=1 lstm_swf block=72 dMAE [-0.94,-0.64] dSev [-2.5,-0.5] dCSI [0.016,0.030]
+h=1 lstm_swf block=168 dMAE [-0.99,-0.59] dSev [-2.6,-0.4] dCSI [0.015,0.030]
+h=1 lstm_swf block=336 dMAE [-1.07,-0.54] dSev [-2.6,-0.4] dCSI [0.013,0.029]
+h=1 ols block=72 dMAE [-1.19,-0.96] dSev [-5.1,-3.4] dCSI [0.021,0.032]
+h=1 ols block=168 dMAE [-1.24,-0.93] dSev [-5.5,-3.3] dCSI [0.021,0.035]
+h=1 ols block=336 dMAE [-1.27,-0.89] dSev [-5.6,-3.4] dCSI [0.021,0.036]
+h=6 tcn block=72 dMAE [0.23,0.74] dSev [-16.5,-8.9] dCSI [0.016,0.051]
+h=6 tcn block=168 dMAE [0.18,0.80] dSev [-16.6,-9.0] dCSI [0.015,0.054]
+h=6 tcn block=336 dMAE [0.16,0.85] dSev [-18.2,-9.5] dCSI [0.017,0.060]
+h=6 lstm block=72 dMAE [-0.27,0.34] dSev [-21.4,-11.4] dCSI [0.021,0.070]
+h=6 lstm block=168 dMAE [-0.31,0.40] dSev [-22.3,-10.7] dCSI [0.017,0.074]
+h=6 lstm block=336 dMAE [-0.31,0.42] dSev [-23.5,-10.7] dCSI [0.017,0.080]
+h=6 stpf block=72 dMAE [0.29,0.66] dSev [-12.9,-7.8] dCSI [0.011,0.043]
+h=6 stpf block=168 dMAE [0.24,0.70] dSev [-13.5,-7.8] dCSI [0.010,0.048]
+h=6 stpf block=336 dMAE [0.19,0.76] dSev [-14.3,-7.7] dCSI [0.010,0.054]
+h=6 stpf_w block=72 dMAE [-0.04,0.08] dSev [-1.1,0.9] dCSI [-0.010,0.001]
+h=6 stpf_w block=168 dMAE [-0.05,0.10] dSev [-1.5,0.9] dCSI [-0.010,0.003]
+h=6 stpf_w block=336 dMAE [-0.05,0.11] dSev [-1.6,0.8] dCSI [-0.010,0.004]
+h=6 lstm2 block=72 dMAE [-0.07,0.33] dSev [-12.3,-5.9] dCSI [0.003,0.039]
+h=6 lstm2 block=168 dMAE [-0.10,0.38] dSev [-13.2,-5.6] dCSI [-0.001,0.044]
+h=6 lstm2 block=336 dMAE [-0.11,0.40] dSev [-14.5,-5.9] dCSI [-0.001,0.048]
+h=6 tcn2 block=72 dMAE [-0.21,0.27] dSev [-12.0,-5.4] dCSI [0.008,0.038]
+h=6 tcn2 block=168 dMAE [-0.22,0.30] dSev [-12.6,-5.3] dCSI [0.007,0.041]
+h=6 tcn2 block=336 dMAE [-0.21,0.29] dSev [-14.2,-5.6] dCSI [0.008,0.046]
+h=6 transformer block=72 dMAE [0.11,0.68] dSev [-15.9,-9.0] dCSI [0.028,0.062]
+h=6 transformer block=168 dMAE [0.04,0.78] dSev [-16.4,-8.7] dCSI [0.028,0.069]
+h=6 transformer block=336 dMAE [-0.04,0.88] dSev [-17.8,-9.0] dCSI [0.031,0.076]
+h=6 lstm_sw block=72 dMAE [-1.16,-0.70] dSev [-3.3,2.6] dCSI [-0.013,0.024]
+h=6 lstm_sw block=168 dMAE [-1.19,-0.69] dSev [-3.6,2.8] dCSI [-0.014,0.025]
+h=6 lstm_sw block=336 dMAE [-1.26,-0.69] dSev [-3.5,3.1] dCSI [-0.016,0.026]
+h=6 lstm_swf block=72 dMAE [-1.04,-0.34] dSev [-3.5,1.7] dCSI [-0.002,0.030]
+h=6 lstm_swf block=168 dMAE [-1.10,-0.29] dSev [-4.0,1.3] dCSI [-0.003,0.032]
+h=6 lstm_swf block=336 dMAE [-1.20,-0.23] dSev [-4.7,1.2] dCSI [-0.001,0.032]
+h=6 ols block=72 dMAE [-4.99,-4.26] dSev [-27.2,-19.6] dCSI [0.094,0.139]
+h=6 ols block=168 dMAE [-5.07,-4.20] dSev [-27.5,-19.7] dCSI [0.094,0.140]
+h=6 ols block=336 dMAE [-5.13,-4.16] dSev [-27.8,-20.0] dCSI [0.094,0.139]
+h=12 tcn block=72 dMAE [0.40,1.01] dSev [-11.2,-5.2] dCSI [-0.004,0.033]
+h=12 tcn block=168 dMAE [0.34,1.02] dSev [-11.2,-5.1] dCSI [-0.006,0.034]
+h=12 tcn block=336 dMAE [0.37,1.04] dSev [-11.3,-5.5] dCSI [-0.006,0.037]
+h=12 lstm block=72 dMAE [0.22,1.03] dSev [-23.8,-16.1] dCSI [0.036,0.089]
+h=12 lstm block=168 dMAE [0.20,1.07] dSev [-24.0,-15.7] dCSI [0.034,0.090]
+h=12 lstm block=336 dMAE [0.23,1.05] dSev [-24.2,-15.9] dCSI [0.034,0.091]
+h=12 stpf block=72 dMAE [0.49,1.05] dSev [-16.1,-11.5] dCSI [0.023,0.056]
+h=12 stpf block=168 dMAE [0.46,1.08] dSev [-16.1,-11.4] dCSI [0.024,0.056]
+h=12 stpf block=336 dMAE [0.40,1.15] dSev [-16.2,-11.3] dCSI [0.023,0.057]
+h=12 stpf_w block=72 dMAE [0.07,0.17] dSev [-0.6,0.9] dCSI [-0.008,0.001]
+h=12 stpf_w block=168 dMAE [0.06,0.18] dSev [-0.6,0.9] dCSI [-0.007,0.001]
+h=12 stpf_w block=336 dMAE [0.06,0.18] dSev [-0.7,0.9] dCSI [-0.007,0.002]
+h=12 lstm2 block=72 dMAE [0.35,0.78] dSev [-7.1,-1.9] dCSI [-0.013,0.018]
+h=12 lstm2 block=168 dMAE [0.33,0.81] dSev [-7.4,-1.9] dCSI [-0.011,0.020]
+h=12 lstm2 block=336 dMAE [0.33,0.81] dSev [-8.0,-2.4] dCSI [-0.010,0.020]
+h=12 tcn2 block=72 dMAE [-0.28,0.39] dSev [-9.8,-3.7] dCSI [0.004,0.031]
+h=12 tcn2 block=168 dMAE [-0.27,0.39] dSev [-9.9,-3.5] dCSI [0.006,0.030]
+h=12 tcn2 block=336 dMAE [-0.26,0.35] dSev [-9.9,-4.1] dCSI [0.007,0.031]
+h=12 transformer block=72 dMAE [0.14,0.92] dSev [-12.9,-6.7] dCSI [0.017,0.052]
+h=12 transformer block=168 dMAE [0.11,0.95] dSev [-12.7,-6.5] dCSI [0.016,0.051]
+h=12 transformer block=336 dMAE [0.06,1.01] dSev [-12.9,-6.6] dCSI [0.018,0.056]
+h=12 lstm_sw block=72 dMAE [-0.90,-0.38] dSev [-1.1,4.8] dCSI [-0.020,0.012]
+h=12 lstm_sw block=168 dMAE [-0.94,-0.35] dSev [-1.2,4.9] dCSI [-0.020,0.014]
+h=12 lstm_sw block=336 dMAE [-0.96,-0.31] dSev [-0.8,5.0] dCSI [-0.021,0.012]
+h=12 lstm_swf block=72 dMAE [-1.59,-0.49] dSev [-1.9,5.1] dCSI [-0.012,0.027]
+h=12 lstm_swf block=168 dMAE [-1.73,-0.43] dSev [-1.9,5.1] dCSI [-0.015,0.030]
+h=12 lstm_swf block=336 dMAE [-1.84,-0.33] dSev [-1.9,5.3] dCSI [-0.017,0.029]
+h=12 ols block=72 dMAE [-3.59,-2.95] dSev [-23.8,-14.9] dCSI [0.058,0.101]
+h=12 ols block=168 dMAE [-3.58,-2.94] dSev [-24.2,-14.5] dCSI [0.059,0.098]
+h=12 ols block=336 dMAE [-3.56,-2.97] dSev [-24.6,-14.8] dCSI [0.057,0.099]
+h=24 tcn block=72 dMAE [0.38,1.11] dSev [-7.7,-0.4] dCSI [-0.012,0.031]
+h=24 tcn block=168 dMAE [0.37,1.16] dSev [-7.6,-0.4] dCSI [-0.013,0.029]
+h=24 tcn block=336 dMAE [0.34,1.22] dSev [-7.5,-1.0] dCSI [-0.008,0.031]
+h=24 lstm block=72 dMAE [0.37,1.29] dSev [-16.2,-7.9] dCSI [0.011,0.059]
+h=24 lstm block=168 dMAE [0.35,1.39] dSev [-16.4,-7.2] dCSI [0.010,0.057]
+h=24 lstm block=336 dMAE [0.28,1.52] dSev [-16.4,-7.8] dCSI [0.011,0.059]
+h=24 stpf block=72 dMAE [0.50,1.43] dSev [-17.5,-9.7] dCSI [0.021,0.066]
+h=24 stpf block=168 dMAE [0.44,1.52] dSev [-17.9,-9.4] dCSI [0.020,0.070]
+h=24 stpf block=336 dMAE [0.37,1.64] dSev [-18.2,-9.3] dCSI [0.018,0.073]
+h=24 stpf_w block=72 dMAE [-0.00,0.13] dSev [-0.6,0.9] dCSI [-0.002,0.008]
+h=24 stpf_w block=168 dMAE [-0.00,0.12] dSev [-0.7,0.9] dCSI [-0.002,0.008]
+h=24 stpf_w block=336 dMAE [-0.01,0.12] dSev [-1.0,0.9] dCSI [-0.002,0.009]
+h=24 lstm2 block=72 dMAE [0.16,0.76] dSev [-9.2,-0.4] dCSI [-0.004,0.031]
+h=24 lstm2 block=168 dMAE [0.18,0.80] dSev [-10.1,-0.1] dCSI [-0.004,0.030]
+h=24 lstm2 block=336 dMAE [0.17,0.79] dSev [-11.4,-0.4] dCSI [-0.001,0.030]
+h=24 tcn2 block=72 dMAE [-0.26,0.67] dSev [-12.5,-2.4] dCSI [0.007,0.062]
+h=24 tcn2 block=168 dMAE [-0.24,0.67] dSev [-12.5,-2.0] dCSI [0.006,0.062]
+h=24 tcn2 block=336 dMAE [-0.15,0.61] dSev [-12.8,-3.2] dCSI [0.010,0.059]
+h=24 transformer block=72 dMAE [0.12,1.12] dSev [-11.6,-2.9] dCSI [0.001,0.048]
+h=24 transformer block=168 dMAE [0.08,1.23] dSev [-12.0,-2.1] dCSI [0.000,0.048]
+h=24 transformer block=336 dMAE [0.06,1.38] dSev [-12.5,-2.4] dCSI [0.004,0.048]
+h=24 lstm_sw block=72 dMAE [-1.74,-0.68] dSev [-3.1,6.5] dCSI [-0.018,0.020]
+h=24 lstm_sw block=168 dMAE [-1.81,-0.60] dSev [-3.6,7.2] dCSI [-0.020,0.019]
+h=24 lstm_sw block=336 dMAE [-1.99,-0.47] dSev [-4.1,8.2] dCSI [-0.024,0.017]
+h=24 lstm_swf block=72 dMAE [-2.56,-0.85] dSev [-11.5,5.0] dCSI [-0.009,0.047]
+h=24 lstm_swf block=168 dMAE [-2.95,-0.66] dSev [-13.1,6.5] dCSI [-0.015,0.052]
+h=24 lstm_swf block=336 dMAE [-3.31,-0.41] dSev [-13.8,8.2] dCSI [-0.021,0.050]
+h=24 ols block=72 dMAE [-1.54,-0.54] dSev [-16.0,-5.6] dCSI [0.011,0.067]
+h=24 ols block=168 dMAE [-1.56,-0.47] dSev [-17.0,-5.8] dCSI [0.016,0.066]
+h=24 ols block=336 dMAE [-1.62,-0.33] dSev [-16.7,-6.4] dCSI [0.017,0.061]
+     h   competitor  dm_p_all  dm_p_all_holm  dm_p_sev  dm_p_sev_holm  n_tests
+0    1          tcn    0.0000         0.0000    0.0000         0.0001       10
+1    1         lstm    0.0000         0.0000    0.0005         0.0021       10
+2    1         stpf    0.0047         0.0047    0.0003         0.0017       10
+3    1       stpf_w    0.0000         0.0000    0.0925         0.0925       10
+4    1        lstm2    0.0000         0.0000    0.0035         0.0106       10
+5    1         tcn2    0.0000         0.0000    0.0004         0.0018       10
+6    1  transformer    0.0000         0.0000    0.0001         0.0006       10
+7    1          ols    0.0000         0.0000    0.0000         0.0000       10
+8    1      lstm_sw    0.0000         0.0000    0.0000         0.0001       10
+9    1     lstm_swf    0.0000         0.0000    0.0058         0.0117       10
+10   6          tcn    0.0001         0.0005    0.0000         0.0000       10
+11   6         lstm    0.8570         1.0000    0.0000         0.0000       10
+12   6         stpf    0.0000         0.0000    0.0000         0.0000       10
+13   6       stpf_w    0.5364         1.0000    0.6944         1.0000       10
+14   6        lstm2    0.2057         0.8229    0.0000         0.0000       10
+15   6         tcn2    0.7832         1.0000    0.0000         0.0000       10
+16   6  transformer    0.0021         0.0104    0.0000         0.0000       10
+17   6          ols    0.0000         0.0000    0.0000         0.0000       10
+18   6      lstm_sw    0.0000         0.0000    0.9290         1.0000       10
+19   6     lstm_swf    0.0000         0.0000    0.8320         1.0000       10
+20  12          tcn    0.0000         0.0000    0.0000         0.0000       10
+21  12         lstm    0.0024         0.0070    0.0000         0.0000       10
+22  12         stpf    0.0000         0.0000    0.0000         0.0000       10
+23  12       stpf_w    0.0000         0.0000    0.3697         0.7394       10
+24  12        lstm2    0.0000         0.0000    0.0000         0.0000       10
+25  12         tcn2    0.6318         0.6318    0.0000         0.0000       10
+26  12  transformer    0.0023         0.0070    0.0000         0.0000       10
+27  12          ols    0.0000         0.0000    0.0000         0.0000       10
+28  12      lstm_sw    0.0000         0.0000    0.4166         0.7394       10
+29  12     lstm_swf    0.0000         0.0000    0.1709         0.5128       10
+30  24          tcn    0.0000         0.0001    0.0011         0.0053       10
+31  24         lstm    0.0001         0.0007    0.0000         0.0000       10
+32  24         stpf    0.0000         0.0000    0.0000         0.0000       10
+33  24       stpf_w    0.0513         0.1026    0.9605         1.0000       10
+34  24        lstm2    0.0026         0.0104    0.0024         0.0097       10
+35  24         tcn2    0.3551         0.3551    0.0000         0.0002       10
+36  24  transformer    0.0065         0.0194    0.0002         0.0013       10
+37  24          ols    0.0000         0.0000    0.0000         0.0000       10
+38  24      lstm_sw    0.0000         0.0000    0.1713         0.5140       10
+39  24     lstm_swf    0.0000         0.0000    0.5898         1.0000       10

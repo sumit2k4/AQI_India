@@ -1,0 +1,26 @@
+design stations : 18 held-out stations
+design cities : 12 held-out stations
+=== horizon 6 ===
+stations train rows 1936497 test rows 132912
+stations done in 928 s
+cities train rows 2111324 test rows 79338
+cities done in 1115 s
+=== horizon 24 ===
+stations train rows 1909386 test rows 130811
+stations done in 1029 s
+cities train rows 2082073 test rows 78219
+cities done in 1108 s
+h                           6                    24             
+setting                holdout same_station holdout same_station
+design   model                                                  
+cities   lgbm_uni        163.6        163.6   191.9        191.4
+         persistence     176.3        176.3   188.0        188.0
+         rgdf_nodecomp   161.4        151.3   184.8        179.4
+         stpf            176.7        164.4   203.1        194.4
+         stpf_w          161.5        151.4   184.2        180.2
+stations lgbm_uni        110.9        110.6   135.0        133.8
+         persistence     133.5        133.6   130.4        130.4
+         rgdf_nodecomp    98.7         92.7   115.5        112.4
+         stpf            109.3        102.4   134.7        130.7
+         stpf_w           97.6         91.4   114.1        113.2
+SPATIAL HOLDOUT DONE

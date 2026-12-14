@@ -1,0 +1,5 @@
+appended ['lstm_sw', 'lstm_swf'] to E:\PhD\Renuka - Air Quality\rgf-pm25-india-fold2\results\preds_h1.parquet
+appended ['lstm_sw', 'lstm_swf'] to E:\PhD\Renuka - Air Quality\rgf-pm25-india-fold2\results\preds_h6.parquet
+appended ['lstm_sw', 'lstm_swf'] to E:\PhD\Renuka - Air Quality\rgf-pm25-india-fold2\results\preds_h12.parquet
+appended ['lstm_sw', 'lstm_swf'] to E:\PhD\Renuka - Air Quality\rgf-pm25-india-fold2\results\preds_h24.parquet
+DL V3 MERGE DONE

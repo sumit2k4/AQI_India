@@ -25,7 +25,8 @@ from scipy import stats
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = os.path.join(ROOT, "results")
 HORIZONS = [1, 6, 12, 24]
-COMPETITORS = ["tcn", "lstm", "stpf", "stpf_w", "lstm2", "tcn2", "transformer"]
+COMPETITORS = ["tcn", "lstm", "stpf", "stpf_w", "lstm2", "tcn2", "transformer",
+               "ols", "lstm_sw", "lstm_swf"]
 THR = 250.0
 B = 1000
 MEAN_BLOCK = 168
